@@ -1,3 +1,7 @@
+## RE-front-end for hr recruitment HRM odoo
+
+Học Bá Company operates a Chinese language learning center that provides Chinese courses for students at different proficiency levels, including beginner, intermediate, advanced, and HSK examination preparation. As the number of students, teachers, classes, and marketing activities continues to grow, the center faces increasing difficulties in managing its academic, operational, and business processes efficiently. 
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
